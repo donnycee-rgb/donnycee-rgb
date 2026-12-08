@@ -66,7 +66,7 @@ How I work, as a diff:
 
 **AV Productions** — the old site was wordy and hard to navigate, so I restructured it into one that tells the whole story as you scroll, with a cinematic identity built around film and sound: hand-drawn SVG animations, a line-art Nairobi skyline that turns into a soundwave, and a fill-in-the-script booking form. A Node.js + PostgreSQL back end runs the owner's admin and booking emails.
 
-**LivoraPulse** brings six areas of wellbeing — physical activity, nutrition, screen time, focus, mood and eco habits — into one daily **LifePulse Score**, and shows people patterns in their own data they can act on ("on days you sleep 7+ hours, your mood is higher"). I designed and built it end to end and run it in production — including the unglamorous part: failing migrations, missing build files and server cold starts.
+**LivoraPulse** brings six areas of wellbeing : physical activity, nutrition, screen time, focus, mood and eco habits — into one daily **LifePulse Score**, and shows people patterns in their own data they can act on ("on days you sleep 7+ hours, your mood is higher"). I designed and built it end to end and run it in production — including the unglamorous part: failing migrations, missing build files and server cold starts.
 
 **Nexus** is built for a client who manages social accounts professionally: workspaces and teams, invite links that are cryptographically signed and single-use, role and permission checks on every route (plus a `usePermission()` hook that hides what a user can't do), and a media upload pipeline that can switch storage providers without code changes.
 
